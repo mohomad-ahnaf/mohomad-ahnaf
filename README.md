@@ -103,13 +103,6 @@ Scalable web application for large-scale academic data extraction and classifica
 
 ---
 
-## 📊 GitHub Statistics
-
-![Ahnaf's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohomad-ahnaf&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohomad-ahnaf&layout=compact)
-
----
 
 ## 📫 Connect With Me
 
